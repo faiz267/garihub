@@ -6,7 +6,7 @@ import {
   Mail,
   LogOut
 } from 'lucide-react'
-import { supabase } from '../supabase'
+import { supabase } from '../Supabase'
 
 export default function AdminLayout() {
   const [session, setSession] = useState()

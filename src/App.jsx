@@ -1,6 +1,6 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { supabase } from './supabase'
+import { supabase } from './Supabase'
 import './App.css'
 import Admin from './Admin'
 

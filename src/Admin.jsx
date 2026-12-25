@@ -1,6 +1,6 @@
 
 import { useEffect, useMemo, useState } from 'react'
-import { supabase } from './supabase'
+import { supabase } from './Supabase'
 import './Admin.css'
 
 const IMAGE_BUCKET = 'car-images'
